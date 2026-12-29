@@ -26,4 +26,4 @@ Please prefer to use English and provide as much information as possible, includ
 - A proof-of-concept or the code used for exploitation, if possible
 - Explanation of the impact and how an attacker can run an exploit
 
-Please note that we do not provide any bug-bounty at the moment.
+Please note that we do not provide any bug-bounty.

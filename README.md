@@ -2,6 +2,9 @@
 
 Gets Twitch, BTTV, FFZ and 7TV emotes as well as parsing text to emotes!
 
+| [![AI:R READ](https://img.shields.io/badge/0rwx-AI:R-grey?style=flat&logoSize=auto&labelColor=13171f)](https://0rwx.com) | LLMs MAY be used for research but SHOULD not have write permission on this codebase. |
+| - | - |
+
 > [!IMPORTANT]  
 > This branch is for the **currently pre-released** 3.0 version.  
 > If you want to see the latest stable version (as of this commit),
