@@ -13,6 +13,34 @@ describe('Test Twitch emotes', () => {
     )
   })
 
+  test('Identify an empty channel or global Twitch response', async () => {
+    const emoteFetcher = new EmoteFetcher({
+      apiClient: {
+        chat: {
+          getChannelEmotes: async () => [],
+          getGlobalEmotes: async () => [],
+        },
+      },
+    })
+
+    await expect(emoteFetcher.fetchTwitchEmotes(123)).rejects.toThrow('No Twitch emotes found for channel 123.')
+    await expect(emoteFetcher.fetchTwitchEmotes()).rejects.toThrow('No global Twitch emotes found.')
+  })
+
+  test('Keep cached Twitch emotes when a subsequent response is empty', async () => {
+    const emotes = [{ id: '1', name: 'Example', formats: ['static'] }]
+    const emoteFetcher = new EmoteFetcher({
+      apiClient: { chat: { getChannelEmotes: async () => emotes } },
+    })
+
+    const first = await emoteFetcher.fetchTwitchEmotes(123)
+    emotes.length = 0
+    const cached = await emoteFetcher.fetchTwitchEmotes(123)
+
+    expect(cached.size).toBe(1)
+    expect(cached.get('Example')).toBe(first.get('Example'))
+  })
+
   if (env.TWITCH_ID === undefined || env.TWITCH_SECRET === undefined ||
       env.TWITCH_ID === '' || env.TWITCH_SECRET === '') {
     test.todo('Notice: Twitch client id/secret missing, not testing fetching and parsing.')

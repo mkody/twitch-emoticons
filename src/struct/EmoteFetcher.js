@@ -267,6 +267,7 @@ class EmoteFetcher {
   /**
    * Fetches the Twitch emotes for a channel.
    * Use `null` for the global emotes channel.
+   * The promise rejects if Twitch returns no emotes and the channel is not cached.
    * @param {number} [channel] - ID of the channel.
    * @returns {Promise<Collection<string, TwitchEmote>>} - A promise that resolves to a collection of {@linkcode TwitchEmote}s.
    */
@@ -286,7 +287,12 @@ class EmoteFetcher {
         )
       }
 
-      return this.channels.get(channel).emotes.filter((e) => e.type === 'twitch')
+      const cachedChannel = this.channels.get(channel)
+      if (!cachedChannel) {
+        throw new TypeError(channel ? `No Twitch emotes found for channel ${channel}.` : 'No global Twitch emotes found.')
+      }
+
+      return cachedChannel.emotes.filter((e) => e.type === 'twitch')
     })
   }
 
