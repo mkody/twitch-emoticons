@@ -44,7 +44,7 @@ class Collection extends Map {
     filter(func, thisArg) {
         if (thisArg) func = func.bind(thisArg);
 
-        const results = new this.constructor();
+        const results = new this.constructor(); // eslint-disable-line new-cap
 
         let i = 0;
         for (const [key, item] of this) {

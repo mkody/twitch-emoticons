@@ -28,18 +28,18 @@
   "dependencies": {
     "@twurple/api": "^7.4.0",
     "@twurple/auth": "^7.4.0",
-    "axios": "^1.18.1"
+    "axios": "^1.23.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@jest/globals": "^30.4.1",
+    "@jest/globals": "^30.5.2",
     "@microsoft/eslint-formatter-sarif": "^3.1.0",
     "docdash": "^2.0.2",
-    "esbuild": "^0.28.1",
-    "eslint": "^10.8.0",
-    "eslint-plugin-jsdoc": "^63.3.2",
-    "globals": "^17.8.0",
-    "jest": "^30.4.2",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-jsdoc": "^65.10.3",
+    "globals": "^17.15.1",
+    "jest": "^30.5.2",
     "jsdoc": "^4.0.5"
   },
   "scripts": {
@@ -65,5 +65,5 @@
     "node": ">=18.0.0",
     "pnpm": ">=11"
   },
-  "packageManager": "pnpm@11.17.0"
+  "packageManager": "pnpm@12.31.0"
 }

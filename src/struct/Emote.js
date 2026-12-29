@@ -50,6 +50,9 @@ class Emote {
         this.code = data.code;
     }
 
+    /* eslint-disable jsdoc/check-param-names */
+    // ^ disabling because this is overriden in subclasses
+    // v notice how we return a `null` when it's supposed to be a string, same reason (and better in 3.x)
     /**
      * Gets the image link of the emote.
      * @param {number} size - The size of the image.
@@ -59,6 +62,7 @@ class Emote {
     toLink() {
         return null;
     }
+    /* eslint-enable jsdoc/check-param-names */
 
     /**
      * Override for `toString`.
