@@ -17,7 +17,7 @@ Gets Twitch, BTTV, FFZ and 7TV emotes as well as parsing text to emotes!
 
 ### List of breaking changes from 2.x to 3.x
 
-- Node.js 20 is required; we have set the minimum to 20.18.1.  
+- Node.js 20 is required; we have set the minimum to 20.19.2.  
   *This library is now an ECMAScript module, so you can use proper `import {...} from '...'` imports.*
 - The initialization of `EmoteFetcher` changed to only use an object as the first parameter for options.
   - API keys for Twitch must now be set with `twitchAppID` and `twitchAppSecret` properties.

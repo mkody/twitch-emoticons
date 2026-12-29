@@ -89,7 +89,7 @@
     "test": "test"
   },
   "engines": {
-    "node": ">=20.18.1"
+    "node": ">=20.19.2"
   },
   "packageManager": "pnpm@12.31.0"
 }
