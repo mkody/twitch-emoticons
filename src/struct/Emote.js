@@ -51,6 +51,8 @@ class Emote {
     this.code = data.code
   }
 
+  /* eslint-disable jsdoc/check-param-names */
+  // ^ disabling because `size` is added in subclasses
   /**
    * Gets the image link of the emote.
    * @param {number} size - The size of the image.
@@ -60,6 +62,7 @@ class Emote {
   toLink () {
     return ''
   }
+  /* eslint-enable jsdoc/check-param-names */
 
   /**
    * Override for `toString`.
