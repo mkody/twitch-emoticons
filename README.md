@@ -116,8 +116,6 @@ npm install @mkody/twitch-emoticons@next
 pnpm add @mkody/twitch-emoticons@next
 # or
 yarn add @mkody/twitch-emoticons@next
-# or
-deno add npm:@mkody/twitch-emoticons@next
 ```
 
 From [jsr]:
@@ -128,8 +126,6 @@ npx jsr add @mkody/twitch-emoticons
 pnpm add jsr:@mkody/twitch-emoticons
 # or
 yarn add jsr:@mkody/twitch-emoticons
-# or (version has to be specified while it is a pre-release)
-deno add jsr:@mkody/twitch-emoticons@3.0.0-beta.8
 ```
 
 [npm]: https://www.npmjs.com/package/@mkody/twitch-emoticons/v/3.0.0-beta.8
