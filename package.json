@@ -54,13 +54,13 @@
     "@twurple/auth": "^8.2.0"
   },
   "devDependencies": {
-    "@microsoft/eslint-formatter-sarif": "^3.1.0",
     "@typescript-eslint/parser": "^8.77.0",
     "cross-env": "^10.1.0",
     "docdash": "^2.0.2",
     "esbuild": "^0.28.2",
     "eslint": "^10.17.0",
     "eslint-plugin-jsdoc": "^65.10.3",
+    "eslint-sarif-next": "^0.1.0",
     "jest": "^30.5.2",
     "jsdoc": "^4.0.5",
     "neostandard": "^0.14.2"
